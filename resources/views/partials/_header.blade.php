@@ -2,8 +2,8 @@
     <div class="navbar navbar-shadow">
       {{-- <div class="navbar-branding" > --}}
         <!-- Branding Image -->
-        <img class="nav-logo {{ Route::currentRouteName() === 'welcome' ? 'hidden' : '' }}" src="{{asset('assets/img/logos/logo.png')}}" alt="Jérôme FAUREL">
-        <a class="nav-brand " href="{{ url('/') }}">
+        <img class="nav-logo" src="{{asset('assets/img/logos/logo.png')}}" alt="Jérôme FAUREL">
+        <a class="nav-brand " style="margin-left: 10px" href="{{ url('/') }}">
           Jérôme FAUREL <br>
           <span style="color:#FF8819;">
           Ingénieur du son

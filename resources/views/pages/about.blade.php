@@ -31,7 +31,7 @@
         </p>
       </div>
     </div>
-    <div class="cv">
+    <div class="cv hidden">
       <p>
         <b>Pour télécharger mon CV :</b>
       </p>
